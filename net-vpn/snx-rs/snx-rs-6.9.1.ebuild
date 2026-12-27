@@ -21,7 +21,6 @@ CRATES="
 	anyhow@1.0.105
 	ar_archive_writer@0.5.5
 	arboard@3.7.0
-	arc-swap@1.9.5
 	arrayref@0.3.9
 	arrayvec@0.7.9
 	as-raw-xcb-connection@1.0.1
@@ -35,7 +34,7 @@ CRATES="
 	async-recursion@1.2.0
 	async-signal@0.2.15
 	async-task@4.8.0
-	async-trait@0.1.92
+	async-trait@0.1.95
 	atk-sys@0.19.0
 	atk@0.19.0
 	atomic-waker@1.1.2
@@ -71,7 +70,7 @@ CRATES="
 	calloop@0.13.0
 	calloop@0.14.5
 	cbc@0.2.1
-	cc@1.15.0
+	cc@1.16.0
 	cexpr@0.6.0
 	cfg-expr@0.20.11
 	cfg-if@1.0.5
@@ -79,14 +78,14 @@ CRATES="
 	cgl@0.3.2
 	chacha20@0.10.2
 	chrono@0.4.46
-	cipher@0.5.2
+	cipher@0.5.3
 	clang-sys@1.9.1
 	clap@4.6.10
 	clap_builder@4.6.10
 	clap_complete@4.6.12
 	clap_derive@4.6.9
 	clap_lex@1.1.2
-	clipboard-win@5.5.0
+	clipboard-win@5.5.1
 	clru@0.6.3
 	cmov@0.5.4
 	codespan-reporting@0.13.1
@@ -123,6 +122,7 @@ CRATES="
 	darling_core@0.24.1
 	darling_macro@0.24.1
 	data-url@0.3.2
+	deranged@0.5.9
 	derive_more-impl@2.1.1
 	derive_more@2.1.1
 	digest@0.11.3
@@ -145,12 +145,12 @@ CRATES="
 	embed-resource@3.0.12
 	endi@1.1.1
 	enum-as-inner@0.6.1
-	enum-as-inner@0.7.0
+	enum-as-inner@1.0.0
 	enumflags2@0.7.12
 	enumflags2_derive@0.7.12
 	equivalent@1.0.3
 	errno@0.3.15
-	error-code@3.4.0
+	error-code@3.4.1
 	euclid@0.22.14
 	event-listener-strategy@0.5.4
 	event-listener@5.4.2
@@ -158,7 +158,7 @@ CRATES="
 	fallible-streaming-iterator@0.1.9
 	fastrand@2.5.0
 	fdeflate@0.3.7
-	fearless_simd@1.3.0
+	fearless_simd@1.4.0
 	femtovg@0.28.0
 	field-offset@0.3.7
 	filetime@0.2.30
@@ -305,6 +305,7 @@ CRATES="
 	intl_pluralrules@7.0.2
 	io-lifetimes@1.0.11
 	ipnet@2.12.3
+	ipsec-ike@0.3.0
 	is_terminal_polyfill@1.70.2
 	itertools@0.15.0
 	itertools@0.16.0
@@ -322,15 +323,15 @@ CRATES="
 	jni-sys@0.4.1
 	jni@0.22.5
 	jobserver@0.1.36
-	js-sys@0.3.107
+	js-sys@0.3.108
 	keyboard-types@0.8.3
 	khronos_api@3.1.0
-	ksni@0.3.9
+	ksni@0.4.0
 	kurbo@0.13.2
 	lazy_static@1.5.1
 	libappindicator-sys@0.10.0
 	libappindicator@0.10.0
-	libc@0.2.191
+	libc@0.2.192
 	libloading@0.8.9
 	libloading@0.9.1
 	libm@0.2.16
@@ -382,6 +383,7 @@ CRATES="
 	nu-ansi-term@0.50.3
 	num-bigint@0.4.8
 	num-complex@0.4.6
+	num-conv@0.2.2
 	num-integer@0.1.47
 	num-iter@0.1.46
 	num-rational@0.4.2
@@ -389,6 +391,7 @@ CRATES="
 	num@0.4.3
 	num_enum@0.7.6
 	num_enum_derive@0.7.6
+	num_threads@0.1.8
 	objc-sys@0.3.5
 	objc2-app-kit@0.2.2
 	objc2-app-kit@0.3.2
@@ -438,7 +441,7 @@ CRATES="
 	option-ext@0.2.0
 	orbclient@0.3.55
 	ordered-float@5.5.1
-	ordered-stream@0.2.0
+	ordered-stream@0.2.1
 	owned_ttf_parser@0.25.3
 	pango-sys@0.22.11
 	pango@0.22.9
@@ -452,9 +455,8 @@ CRATES="
 	parley_data@0.12.0
 	parley_emoji@0.12.0
 	parley_engine@0.12.0
-	parse_int@0.9.0
 	passterm@2.1.0
-	pastey@0.2.3
+	pastey@0.2.4
 	percent-encoding@2.3.2
 	pest@2.9.7
 	pest_derive@2.9.7
@@ -481,15 +483,16 @@ CRATES="
 	portable-atomic-util@0.2.8
 	portable-atomic@1.15.0
 	potential_utf@0.1.6
+	powerfmt@0.2.1
 	presser@0.3.1
-	prettyplease@0.3.0
+	prettyplease@0.3.1
 	proc-macro-crate@3.5.0
 	proc-macro-hack@0.5.20+deprecated
-	proc-macro2@1.0.107
+	proc-macro2@1.0.112
 	profiling@1.0.18
 	psm@0.1.32
 	pulldown-cmark@0.13.6
-	pxfm@0.2.2
+	pxfm@0.2.4
 	quick-error@2.0.1
 	quick-xml@0.41.0
 	quote@1.0.47
@@ -530,7 +533,7 @@ CRATES="
 	rustc-hash@2.1.5
 	rustc_version@0.4.1
 	rustix@0.38.44
-	rustix@1.1.6
+	rustix@1.1.7
 	rustls-native-certs@0.8.5
 	rustls-openssl@0.4.2
 	rustls-pki-types@1.16.0
@@ -566,7 +569,7 @@ CRATES="
 	simd_cesu8@1.2.1
 	simdutf8@0.1.5
 	simplecss@0.2.2
-	siphasher@1.0.5
+	siphasher@1.0.6
 	skia-bindings@0.157.0
 	skia-safe@0.157.0
 	skrifa@0.44.0
@@ -615,14 +618,17 @@ CRATES="
 	taffy@0.15.1
 	tar@0.4.47
 	target-lexicon@0.13.5
-	tauri-winrt-notification@0.8.1
+	tauri-winrt-notification@0.9.0
 	tempfile@3.27.0
 	text-size@1.1.1
 	thiserror-impl@1.0.69
-	thiserror-impl@2.0.21
+	thiserror-impl@2.0.24
 	thiserror@1.0.69
-	thiserror@2.0.21
+	thiserror@2.0.24
 	thread_local@1.1.10
+	time-core@0.1.9
+	time-macros@0.2.32
+	time@0.3.55
 	tiny-skia-path@0.11.4
 	tiny-skia-path@0.12.0
 	tiny-skia@0.11.4
@@ -633,7 +639,7 @@ CRATES="
 	tokio-macros@2.7.2
 	tokio-native-tls@0.3.1
 	tokio-util@0.7.20
-	tokio@1.54.2
+	tokio@1.55.0
 	toml@1.2.3+spec-1.1.0
 	toml_datetime@1.1.3+spec-1.1.0
 	toml_edit@0.25.22+spec-1.1.0
@@ -648,7 +654,7 @@ CRATES="
 	tracing-log@0.2.0
 	tracing-subscriber@0.3.24
 	tracing@0.1.45
-	tray-icon@0.28.0
+	tray-icon@0.29.0
 	try-lock@0.2.5
 	ttf-parser@0.25.1
 	tun@0.8.17
@@ -679,7 +685,8 @@ CRATES="
 	utf8_iter@1.1.0
 	utf8parse@0.2.2
 	utf_types@1.0.0
-	uuid@1.29.3
+	uuid-rng-internal@1.30.0
+	uuid@1.30.0
 	valuable@0.1.1
 	vcpkg@0.2.15
 	version-compare@0.2.2
@@ -691,11 +698,11 @@ CRATES="
 	walkdir@2.5.1
 	want@0.3.2
 	wasi@0.11.1+wasi-snapshot-preview1
-	wasm-bindgen-futures@0.4.80
-	wasm-bindgen-macro-support@0.2.130
-	wasm-bindgen-macro@0.2.130
-	wasm-bindgen-shared@0.2.130
-	wasm-bindgen@0.2.130
+	wasm-bindgen-futures@0.4.81
+	wasm-bindgen-macro-support@0.2.131
+	wasm-bindgen-macro@0.2.131
+	wasm-bindgen-shared@0.2.131
+	wasm-bindgen@0.2.131
 	wayland-backend@0.3.17
 	wayland-client@0.31.15
 	wayland-csd-frame@0.3.0
@@ -707,9 +714,9 @@ CRATES="
 	wayland-protocols@0.32.13
 	wayland-scanner@0.31.11
 	wayland-sys@0.31.11
-	web-sys@0.3.107
+	web-sys@0.3.108
 	web-time@1.1.0
-	webbrowser@1.2.8
+	webbrowser@1.2.9
 	webkit6-sys@0.6.0
 	webkit6@0.6.1
 	webpki-root-certs@1.0.12
@@ -797,9 +804,9 @@ CRATES="
 	yoke-derive@0.8.4
 	yoke@0.8.4
 	zbus@5.19.0
-	zbus@6.7.0
+	zbus@6.9.0
 	zbus_macros@5.19.0
-	zbus_macros@6.7.0
+	zbus_macros@6.9.0
 	zbus_names@4.3.5
 	zbus_utils@6.2.0
 	zcheapstr@1.4.0
@@ -814,14 +821,16 @@ CRATES="
 	zerovec@0.11.9
 	zlib-rs@0.6.10
 	zmij@1.0.23
-	zocket@0.2.1
+	zocket@0.2.2
 	zruntime@0.2.5
-	zune-core@0.5.5
-	zune-jpeg@0.5.17
+	zune-core@0.5.6
+	zune-jpeg@0.5.19
 	zvariant@5.15.1
 	zvariant_derive@5.15.1
 	zvariant_utils@4.2.0
 "
+
+
 RUST_MIN_VER="1.96.0"
 
 inherit cargo desktop systemd
@@ -829,13 +838,18 @@ inherit cargo desktop systemd
 DESCRIPTION="Open Source Client For Check Point VPN Tunnels"
 HOMEPAGE="https://github.com/ancwrd1/snx-rs"
 
-# Ключевой момент: вручную добавить tarball isakmp в SRC_URI
-# Коммит взят из Cargo.lock / существующего ebuild
-ISAKMP_COMMIT="04cba9ce850851b172bad87598c9c0e62c07aedd"
+LICENSE="AGPL-3"
+# Dependent crate licenses
+LICENSE+="
+	0BSD Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD Boost-1.0
+	CDLA-Permissive-2.0 ISC MIT MPL-2.0 Unicode-3.0 Unlicense WTFPL-2
+	ZLIB
+	|| ( GPL-3 )
+"
+
 
 SRC_URI="
 	https://github.com/ancwrd1/snx-rs/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz
-	https://github.com/ancwrd1/isakmp/archive/${ISAKMP_COMMIT}.tar.gz -> isakmp-${ISAKMP_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}
 "
 
@@ -864,12 +878,7 @@ RDEPEND="
 
 DEPEND="${RDEPEND}"
 
-# Указываем cargo.eclass, где находится уже распакованный isakmp
-# Формат: [имя_крейта]="URL;commit;путь_к_Cargo.toml"
-# Путь относительный от $WORKDIR
-declare -A GIT_CRATES=(
-	[isakmp]="https://github.com/ancwrd1/isakmp;${ISAKMP_COMMIT};isakmp-${ISAKMP_COMMIT}"
-)
+
 
 src_unpack() {
 	# Сначала распаковать все tarball из SRC_URI (включая isakmp)
@@ -878,31 +887,6 @@ src_unpack() {
 	cargo_src_unpack
 }
 
-src_prepare() {
-	default
-
-	# Удалить префикс /opt/snx-rs из служебных файлов
-	sed -i -re 's|/opt/snx-rs/||g' package/snx-rs.service || die
-	sed -i -re 's|/opt/snx-rs/||g' package/snx-rs-gui.desktop || die
-    
-patch -p1 << EOF || die
---- a/crates/snxcore/Cargo.toml	2026-12-26 16:48:23.232051127 +0300
-+++ b/crates/snxcore/Cargo.toml	2026-12-26 16:57:37.744032449 +0300
-@@ -14,7 +14,7 @@
- workspace = true
- 
- [dependencies.isakmp]
--git = "https://github.com/ancwrd1/isakmp.git"
-+path = "${WORKDIR}/isakmp-${ISAKMP_COMMIT}"
- 
- [dependencies.i18n]
- path = "../i18n"
-EOF
-
-
-#rm -f Cargo.lock || die
-
-}
 
 
 src_compile() {
@@ -922,13 +906,20 @@ src_install() {
 	dobin target/release/snx-rs
 	dobin target/release/snxctl
 
+
 	if use gui; then
 		dobin target/release/snx-rs-gui
 	fi
 
-	insinto /usr/share/snx-rs
-	doins package/snx-rs.conf
-	fperms 0644 /usr/share/snx-rs/snx-rs.conf
+	doicon -s 256 "package/wix/${PN}.png"
+	for icon in package/icons/*; do
+		doicon -s scalable "${icon}"
+	done
+
+	# Allows members of the snx-rs group to configure DNS through systemd-resolved
+	insinto /etc/polkit-1/rules.d
+	doins "package/50-snx-rs.rules"
+
 
 	systemd_dounit package/snx-rs.service
 
@@ -936,9 +927,5 @@ src_install() {
 		domenu package/snx-rs-gui.desktop
 	fi
 
-	if ! use systemd; then
-		newconfd "${FILESDIR}/conf.d.snx-rs" snx-rs
-		newinitd "${FILESDIR}/init.d.snx-rs" snx-rs
-	fi
 }
 
