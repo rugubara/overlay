@@ -926,7 +926,7 @@ src_install() {
 	if use gui; then
 		domenu package/snx-rs-gui.desktop
 	fi
-
+	ewarn "When DNS queries to corporate domains fail with 'DNSSEC validation failed for question example.tld IN DS: no-signature', use .negative file for the domain in /etc/dnssec-trust-anchors.d/ to disable DNSSEC verification for the domain"
 }
 
 
