@@ -833,7 +833,7 @@ CRATES="
 
 RUST_MIN_VER="1.96.0"
 
-inherit cargo desktop systemd
+inherit cargo desktop systemd xdg
 
 DESCRIPTION="Open Source Client For Check Point VPN Tunnels"
 HOMEPAGE="https://github.com/ancwrd1/snx-rs"
@@ -929,11 +929,5 @@ src_install() {
 
 }
 
-pkg_postinst() {
-	xdg_icon_cache_update
-}
 
-pkg_postrm() {
-	xdg_icon_cache_update
-}
 
